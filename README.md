@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Romandishu77/leet_DSA_java/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/Romandishu77/leet_DSA_java/tree/master/0268-missing-number) |
+| [1572-matrix-diagonal-sum](https://github.com/Romandishu77/leet_DSA_java/tree/master/1572-matrix-diagonal-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -31,4 +32,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Romandishu77/leet_DSA_java/tree/master/0058-length-of-last-word) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/Romandishu77/leet_DSA_java/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
